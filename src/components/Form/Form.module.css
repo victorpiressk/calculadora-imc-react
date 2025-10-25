@@ -1,0 +1,13 @@
+.input-group {
+    max-width: 540px;
+    width: 100%;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+
+    @media (max-width: 640px) {
+        display: block;
+    }
+}
